@@ -33,7 +33,8 @@ I know a variety of programming languages, and don't plan on stopping on learnin
 - Rust
 - Go
 - C
-- ASM 
+- ASM
+- French
 
 ## Projects <a name="projects"></a>
 I always have some sort of project going on, and a code file full of possible other items to work on that I have looked at in the past.
