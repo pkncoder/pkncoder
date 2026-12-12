@@ -1,6 +1,6 @@
 # Welcome
 
-Hi there! I'm Kia! I enjoy learning and making as many interesting programs that I can find. From high level topics like SwiftUI APPS, to low level topics like GBA development.
+Hi there! I'm Kia! I enjoy learning and making as many interesting programs that I can find.
 
 ## Hyperlinks of Contents
 1. [More About Me](#moreaboutme)
@@ -9,7 +9,6 @@ Hi there! I'm Kia! I enjoy learning and making as many interesting programs that
 	1. [Known Languages](#knownlanguages)
 	2. [Langauges on my Radar](#radarlanguages)
 4. [Projects](#projects)
-5. [Kia's Cottage](#kiascottage)
 
 ## More About Me <a name="moreaboutme"></a>
 As I said, my name is Kia, but my username here is pknocder. Fun fact! My username came from my steam account's randomly generated username as "pkngamer," and I have molded that username to lots of things (pkner being the un-specialized one).
@@ -23,16 +22,15 @@ I know a variety of programming languages, and don't plan on stopping on learnin
 ### Known Languages <a name="knownlanguages"></a>
 - Python
 - Java
-- C++
+- C++ / C
 - The usual "not actually programming languages" of HTML/CSS/JS
 - Swift (spesifically Apple's Swift UI package)
 - Metal
 - GLSL
+- Rust
 
 ### Languages On My Radar <a name="radarlanguages"></a>
-- Rust
 - Go
-- C
 - ASM
 - French
 
@@ -40,15 +38,8 @@ I know a variety of programming languages, and don't plan on stopping on learnin
 I always have some sort of project going on, and a code file full of possible other items to work on that I have looked at in the past.
 <br>
 My current project(s) are:
-- <a href="https://pkncoder.github.io">Kia's Cottage</a> (never ending)
-- App for teaching how games make fancy scenes through materials from brick to glass ball
-- 3DS and GBA programming
-
-## Kia's Cottage <a name="kiascottage"></a>
-I like to outline this project of mine, since it is something *I always come back* to!
-
-Kia's Cottage is my website that holds many things, all using Static JavaScript, hosted off of Github Pages (because I am cheap). Link: <a href="https://pkncoder.github.io">https://pkncoder.github.io</a>
-
-This website is a personal project about learning everything to do with making a website. I have looked into React, jQuery, Python Flask, and just pure JavaScript, HTML 5, and CSS.
-
-I am always working on it, and update it occasionally. Usually in a big phase when there isn't anything else to be worked on.
+- <a href="https://pkncoder.github.io/Engine"><span>Tempname: Engine</span></a> - A 3d rendering engine built for versatility & user capabilities.
+- <a href="https://www.shadertoy.com/view/fcdSDN"><span>Shadertoy Ray Marcher</span></a> - The online renderer that I use to show my capabilities & as a test before it's ported into Tempname: Engine.
+Notable Mentions:
+- <a href="https://pkncoder.github.io/LightTeachings"><span>Light-Teachings</span></a> - My submission for the Congressional App Challenge (2025) that won OH-09
+- <a href="https://www.shadertoy.com/view/7fBSzR"><span>Shadertoy Path Tracer</span></a> - A semi-realtime path tracer that is similar to the ray marcher. Progress stopped to focus on new techniques - eventually will remake it. 
